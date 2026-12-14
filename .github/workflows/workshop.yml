@@ -29,9 +29,9 @@ jobs:
         run: |
           stage=$(python tools/materialize.py notebooks/Awlawiya.ipynb build)
           echo "stage=$stage" >> "$GITHUB_OUTPUT"
-      - name: Install and test
+      - name: Compile Python source
         working-directory: build
-        run: |
+        run: python -m compileall -q app
           python -m pip install -r requirements-dev.txt
           python -m pytest -q
       - name: Review quality gates
