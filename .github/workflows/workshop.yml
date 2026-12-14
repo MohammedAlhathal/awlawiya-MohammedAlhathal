@@ -31,9 +31,10 @@ jobs:
           echo "stage=$stage" >> "$GITHUB_OUTPUT"
       - name: Compile Python source
         working-directory: build
-        run: python -m compileall -q app
-          python -m pip install -r requirements-dev.txt
-          python -m pytest -q
+          run: |
+  python -m compileall -q app
+  python -m pip install -r requirements-dev.txt
+  python -m pytest -
       - name: Review quality gates
         if: steps.source.outputs.stage == '3'
         working-directory: build
