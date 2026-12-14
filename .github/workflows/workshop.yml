@@ -34,7 +34,7 @@ jobs:
           run: |
   python -m compileall -q app
   python -m pip install -r requirements-dev.txt
-  python -m pytest -
+  python -m pytest -q
       - name: Review quality gates
         if: steps.source.outputs.stage == '3'
         working-directory: build
