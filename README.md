@@ -1,6 +1,5 @@
 # Awlawiya | Software Engineering Practices for AI Systems
 
-# awlawiya
 
 A containerized FastAPI service (`synthetic-lr-v1`) built with Python 3.12 (`python:3.12-slim`), orchestrated with Docker Compose, validated via automated smoke tests (`scripts/smoke.py`), and published to GitHub Container Registry (`ghcr.io`) with staging verification under release `v1.0.0`.
 
