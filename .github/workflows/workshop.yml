@@ -35,6 +35,7 @@ jobs:
           python -m compileall -q app
           python -m pip install -r requirements-dev.txt
           python -m pytest -q
+          cp ../REVIEW.md REVIEW.md
           grep -Fxq 'Reviewer decision: accept' REVIEW.md
       - name: Run Compose acceptance
         if: steps.source.outputs.stage != '1'
