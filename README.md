@@ -30,8 +30,8 @@ awlawiya-MohammedAlhathal/
 ├── docker-compose.yml    # Compose orchestration defining the `api` service (build-api-1) and smoke test execution
 ├── requirements.txt      # Pinned Python dependencies (fastapi==0.141.1, uvicorn==0.52.1, pydantic==2.13.4, etc.)
 └── README.md             # Project documentation, engineering notes, verification history, and release references
-
-Engineering & Verification Breakdown
+---
+## Engineering & Verification Breakdown
 1. Build & Container Lifecycle (docker compose up --build --wait api)
 During container builds and smoke verification runs, the build pipeline executes the following stages:
 
